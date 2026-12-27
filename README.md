@@ -26,6 +26,9 @@ Express.js,
 MongoDB,
 Context API,
 Redux Toolkit,
+Python,
+DSA,
+AI Engineering,
 Git,
 GitHub
 
