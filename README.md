@@ -39,5 +39,7 @@ GitHub
 - Razorpay payment integration
 ## Connect With Me
 LinkedIn:https://www.linkedin.com/in/rajesh-kumar-behera-317341433/
+
+Email: beherarajesh6601@gmail.com 
+
 Portfolio:
-Email: beherarajesh6601@gmail.com  
