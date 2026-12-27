@@ -1,16 +1,37 @@
-## Hi there 👋
+Rajesh Behera
 
-<!--
-**Rjsbehera/Rjsbehera** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+@yourusername
+MERN Stack Developer
 
-Here are some ideas to get you started:
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Hi, I'm Rajesh Behera 👋
+
+A passionate MERN Stack Developer focused on building responsive, scalable, and user-friendly web applications.
+
+About Me
+- 🌱 Learning advanced full-stack development.
+- 💻 Building real-world MERN projects.
+- ⚡ Interested in REST APIs and backend development.
+- 🎯 Looking for opportunities as a Junior MERN Stack Developer.
+Tech Stack
+HTML5
+CSS3
+JavaScript
+React.js
+Tailwind CSS
+Node.js
+Express.js
+MongoDB
+MySQL
+Redux Toolkit
+Git
+GitHub
+
+Featured Projects
+- E-commerce application
+- Authentication system
+- Shopping cart with Redux Toolkit
+- Razorpay payment integration
+Connect With Me
+
+LinkedIn · Portfolio · Email
