@@ -1,37 +1,38 @@
-Rajesh Behera
+### Rajesh Kumar Behera
 
-@yourusername
+Rjsbehera
 MERN Stack Developer
 
 
-Hi, I'm Rajesh Behera 👋
+## Hi, I'm Rajesh Behera 
 
 A passionate MERN Stack Developer focused on building responsive, scalable, and user-friendly web applications.
 
-About Me
-- 🌱 Learning advanced full-stack development.
-- 💻 Building real-world MERN projects.
-- ⚡ Interested in REST APIs and backend development.
-- 🎯 Looking for opportunities as a Junior MERN Stack Developer.
-Tech Stack
+## About Me
+-  Learning advanced full-stack development.
+-  Building real-world MERN projects.
+-  Interested in REST APIs and backend development.
+-  Looking for opportunities as a Junior MERN Stack Developer.
+## Tech Stack
 HTML5
 CSS3
 JavaScript
 React.js
 Tailwind CSS
+Bootstrap
 Node.js
 Express.js
 MongoDB
-MySQL
+Context API
 Redux Toolkit
 Git
 GitHub
 
-Featured Projects
+## Featured Projects
 - E-commerce application
 - Authentication system
 - Shopping cart with Redux Toolkit
 - Razorpay payment integration
-Connect With Me
-
-LinkedIn · Portfolio · Email
+## Connect With Me
+Email: 
+LinkedIn:  
